@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./OpenWarpStack_GitHub_avatar.png" alt="Logo OpenWarpStack" width="160" />
+  <img src="https://raw.githubusercontent.com/OpenWarpStack/.github/main/profile/OpenWarpStack_GitHub_avatar.png" alt="Logo OpenWarpStack" width="160" />
 
   <h1>OpenWarpStack</h1>
 
