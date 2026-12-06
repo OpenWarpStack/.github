@@ -1,2 +1,0 @@
-# .github
-OpenWarpStack organization profile.
